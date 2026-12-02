@@ -36,7 +36,7 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- 
+ ![image](https://github.com/VijayVarshan2008/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/4fe5bc22708861648b0376bfd7f5a12d4d7cf831/Ex%3B1.2.png)
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
